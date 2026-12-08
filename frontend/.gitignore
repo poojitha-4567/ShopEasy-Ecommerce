@@ -1,0 +1,75 @@
+
+# ==================================
+# REACT FRONTEND
+# ==================================
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local files
+*.local
+
+# ==================================
+# DJANGO BACKEND
+# ==================================
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+
+# Django files
+staticfiles/
+media/
+
+# ==================================
+# ENVIRONMENT VARIABLES
+# ==================================
+
+.env
+.env.*
+!.env.example
+
+# ==================================
+# EDITOR FILES
+# ==================================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==================================
+# SYSTEM FILES
+# ==================================
+
+Thumbs.db
+desktop.ini
